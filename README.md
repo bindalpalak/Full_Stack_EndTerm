@@ -9,10 +9,10 @@
 
 | Team Member | Role | Responsibilities |
 |---|---|---|
-| **Team Leader** | GitHub & Integration Lead | Maintains the GitHub repository, creates/reviews Pull Requests, merges feature branches, resolves integration issues, and verifies the final build |
-| **Member 1** | Quiz Management Developer | Quiz and question management: quiz creation, saved quizzes, question creation, question types, options, and correct-answer configuration |
-| **Member 2** | Live Game Developer | Game session creation, unique PIN generation, game lifecycle, question progression, server-side deadlines, and WebSocket event broadcasting |
-| **Member 3** | Player & Results Developer | Player registration, answer submission, answer validation/scoring, leaderboard data, and CSV results export |
+| **Team Leader - Palak Bindal** | GitHub & Integration Lead | Maintains the GitHub repository, creates/reviews Pull Requests, merges feature branches, resolves integration issues, and verifies the final build |
+| **Member 1 - Aryan Kumar** | Quiz Management Developer | Quiz and question management: quiz creation, saved quizzes, question creation, question types, options, and correct-answer configuration |
+| **Member 2 - Suraj Kuamr** | Live Game Developer | Game session creation, unique PIN generation, game lifecycle, question progression, server-side deadlines, and WebSocket event broadcasting |
+| **Member 3 - Abhyuday Singh** | Player & Results Developer | Player registration, answer submission, answer validation/scoring, leaderboard data, and CSV results export |
 
 > Update the role labels with the actual names of all four team members before the final submission. Do not claim a person contributed code they did not write.
 
